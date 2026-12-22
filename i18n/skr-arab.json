@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"reassignedits": "ورتن آلا ترمیماں ٻئے ناں کرو",
+	"reassignedits-desc": "پراݨے ورتن آلے دیاں ترمیماں نویں ورتن آلے کوں ول سونپݨ دی اجازت ݙیندا ہے",
+	"reassignedits-error-invalid": "ورتݨ آلا ناں \"$1\" غلط ہے۔",
+	"reassignedits-new": "نواں ورتن آلا ناں",
+	"reassignedits-old": "پراݨا ورتن آلا ناں",
+	"reassignedits-submit": "جمع کرواؤ",
+	"reassignedits-success": "\"$1\" دیاں ترمیماں \"$2\" کوں ول سونپیاں ڳئیاں۔",
+	"reassignedits-summary": "پراݨے ورتن آلے توں نویں کوں ترمیماں ول سونپو۔",
+	"reassignedits-updatelog-title": "لاگ عنواناں وچ ورتݨ آلا ناں تازہ کرو",
+	"reassignedits-updatelog-user": "لاگاں وچ کرݨ آلا ورتن آلا تازہ کرو",
+	"action-reassignedits": "سودھے پرانے ورتن آلے توں نویں کوں ٻہوں سونپو",
+	"right-reassignedits": "پراݨے ورتن آلے دیاں ترمیماں نویں ورتن آلے کوں ول سونپو"
+}
